@@ -1,0 +1,9 @@
+pypdf
+langchain-core
+langchain-text-splitters
+langchain-google-genai
+python-dotenv
+numpy
+rank_bm25
+gradio
+fonttools

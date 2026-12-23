@@ -1,0 +1,7 @@
+.venv/
+.venv-py315/
+.env
+__pycache__/
+*.pyc
+data/sample_pdfs/*.pdf
+data/index/
