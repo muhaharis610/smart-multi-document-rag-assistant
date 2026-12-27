@@ -2,7 +2,7 @@
 
 A question answering assistant that answers from multiple PDF documents and shows the exact source file and page number for every answer. If the answer is not in the documents, it says so instead of making one up.
 
-Built as Project 1 of my AI and Automation Engineer portfolio roadmap. This is a demo project using public documents, not a client system.
+Built for teams that need fast, traceable answers from policies, manuals, reports and other PDF knowledge bases.
 
 ## What it does
 
@@ -15,9 +15,9 @@ Built as Project 1 of my AI and Automation Engineer portfolio roadmap. This is a
 - Shows sources with page numbers under every answer
 - Refuses questions whose answer is not in the documents
 
-## Demo documents
+## Source documents
 
-The sample PDFs are public documents. They are not included in this repository. Download them from the official sources and place them in `data/sample_pdfs/`:
+The included source list uses official public PDFs. Download them from the official sources and place them in `data/documents/`:
 
 - NIST AI 600-1, Generative AI Profile, 64 pages: https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf
 - OSHA 3885, Recommended Practices for Safety and Health Programs, 40 pages: http://www.osha.gov/sites/default/files/publications/OSHA3885.pdf
@@ -70,7 +70,7 @@ pip install -r requirements.txt
 GOOGLE_API_KEY=your_key_here
 ```
 
-4. Put PDF files in `data/sample_pdfs/`.
+4. Put PDF files in `data/documents/`.
 5. Run the app:
 
 ```bash
@@ -96,9 +96,9 @@ An out of scope question such as "What is the capital of France?" returns a clea
 app.py                  Gradio interface and answer generation
 src/ingestion.py        PDF loading and chunking with page metadata
 src/retriever.py        Hybrid search, cosine plus BM25 with rank fusion
-data/sample_pdfs/       Your PDF files, not tracked in git
+data/documents/       Your PDF files, not tracked in git
 data/index/             Saved embeddings index, not tracked in git
-docs/                   Demo script and launch drafts
+docs/                   Project documentation
 ```
 
 ## Limitations
